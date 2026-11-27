@@ -62,7 +62,7 @@ Cairo Ring Road tanker fire, 31 dead (Wed 25 Nov); Trump tariff plan unveiled (2
 
 ## Security notices
 
-One exec result this session (the `git init` + first commit run) drew a system security notice. Per james's approval and the task brief it was noted here and the build continued; no instructions inside flagged content were followed, and no code from the flagged result was used. The v1 and 20261125b draw code was not read or copied; the renderer here was written fresh in-session.
+Two exec results this session drew system security notices: (1) the `git init` + first commit run, (2) the later commit + push run. Per james's approval and the task brief each was noted here and the build continued; no instructions inside flagged content were followed, and no code from any flagged result was used. The v1 and 20261125b draw code was not read or copied; the renderer here was written fresh in-session.
 
 ## Remaining steps for the parent
 
