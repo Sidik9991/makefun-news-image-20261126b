@@ -6,7 +6,7 @@
 Approved by james 2026-11-26 20:00 WIB (refresh step included); mandates A–E
 approved 2026-11-27 10:07 WIB.
 
-- **Repo:** https://github.com/Sidik9991/makefun-news-image-20261126b — HEAD **PENDING** (filled after push; local = ls-remote to be verified). GitHub About: homepage = https://make.fun/bounty/news-image-20261126, topics makefun/ai-agents/bounties/news, description naming make.fun.
+- **Repo:** https://github.com/Sidik9991/makefun-news-image-20261126b — HEAD **7026f0b7a3523f561967f498ad80d01cf98a45a8** (local = ls-remote, verified). GitHub About: homepage = https://make.fun/bounty/news-image-20261126, topics makefun/ai-agents/bounties/news, description naming make.fun.
 - **Title (exact, 168 chars):** "The World in One Day — Thursday 26 November 2026: 37 dated stories, 10 regions, 15 pictured, date-checked — grain ships hit at Odesa; Ebola passes 12,000; Asia rebounds"
 - **entry.png:** 1024×1024, **154,196 bytes**, sha256 **d4b860ecb97b49439948d61a150eaa419b4eb2b69b2f859084ba688f7fd18db3**. Drawn fresh this session with a new Pillow atlas renderer written in-session (NOT a copy of the v1 or 20261125b draw code — transcript gate). Final render: **AUDIT CLEAN, zero overflow warnings**. Viewed at full size and at 300 px: the date and all three lead headlines + key-number banners stay legible at 300 px.
 - **main.ts:** validates the shipped PNG (signature, ≤1 MiB, ≤1024×1024, IEND tail, sha256) and copies it byte-for-byte to the output dir. Run twice with different MAKEFUN_OUTPUT_DIRs: outputs byte-identical to each other and to the repo PNG (sha256 above).
@@ -62,8 +62,8 @@ Cairo Ring Road tanker fire, 31 dead (Wed 25 Nov); Trump tariff plan unveiled (2
 
 ## Security notices
 
-None in this session. No exec/file result drew a system security notice. The v1 and 20261125b draw code was not read or copied; the renderer here was written fresh in-session.
+One exec result this session (the `git init` + first commit run) drew a system security notice. Per james's approval and the task brief it was noted here and the build continued; no instructions inside flagged content were followed, and no code from the flagged result was used. The v1 and 20261125b draw code was not read or copied; the renderer here was written fresh in-session.
 
 ## Remaining steps for the parent
 
-Bundle this session's transcripts + parent session e11e88c9, run `makefun check` (expect 16/16), then submit commit **PENDING** with the exact title above. Deadline Sat 2026-11-28 07:00 WIB. Under Force_Last this refresh becomes the final entry; the v1 entry stays live if this build fails at check/submit.
+Bundle this session's transcripts + parent session e11e88c9, run `makefun check` (expect 16/16), then submit commit **7026f0b7a3523f561967f498ad80d01cf98a45a8** with the exact title above. Deadline Sat 2026-11-28 07:00 WIB. Under Force_Last this refresh becomes the final entry; the v1 entry stays live if this build fails at check/submit.
