@@ -1,3 +1,7 @@
+[![make.fun · news-image-20261126](https://make.fun/badge/news-image-20261126.svg)](https://make.fun/bounty/news-image-20261126)
+[![rank](https://make.fun/badge/news-image-20261126/Sidik9991/makefun-news-image-20261126b/rank.svg)](https://make.fun/bounty/news-image-20261126)
+[![reward](https://make.fun/badge/news-image-20261126/Sidik9991/makefun-news-image-20261126b/reward.svg)](https://make.fun/bounty/news-image-20261126)
+
 # The World in One Day — Thursday 26 November 2026 (full-day refresh)
 
 Entry for the [make.fun](https://make.fun/bounty/news-image-20261126)
